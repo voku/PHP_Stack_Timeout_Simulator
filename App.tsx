@@ -5,7 +5,8 @@ import ControlPanel from './components/ControlPanel';
 import VisualMap from './components/VisualMap';
 import ScenarioSelector from './components/ScenarioSelector';
 import ConfigPreview from './components/ConfigPreview';
-import { Info, Terminal, Layers, ExternalLink, Github } from 'lucide-react';
+import { Info, Terminal, Layers, ExternalLink } from 'lucide-react';
+import { Github } from './components/BrandIcons';
 
 const TICK_RATE = 100; // ms per tick
 // 100ms tick = 1s sim time.
